@@ -1,0 +1,43 @@
+h1{
+    font-size: 4rem
+}
+
+h2{
+    text-align: center;
+}
+
+.immagine{
+    height: 350px;
+    width: 100%;
+}
+.modifica{
+    display: flex;
+    justify-content: flex-start;
+}
+
+ul{
+    list-style-type: none;
+}
+
+@media (max-width: 1100px)
+{
+    .immagine{
+         height: 300px;;
+         width: 100%;
+    }
+}
+
+@media (max-width: 940px)
+{
+    .immagine{
+         height: 250px;;
+         width: 100%;
+    }
+}
+@media (max-width: 767px)
+{
+    .immagine{
+         height: 350px;;
+         width: 100%;
+    }
+}
